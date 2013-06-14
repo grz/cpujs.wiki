@@ -101,9 +101,9 @@ Function report(dataArray){
 <br>b)TM_MISSION_DELAY//设置单次任务执行时间超过多少ms要被log出来，默认是5ms
 【CPUJS.Config. TM_MISSION_DELAY =5;】
 ## 四、CPUJS的配置使用说明
-<br>1)一般情况下在页面地址的search里面添加cpujs_debugger，即可以进入cpujs的调试模式，在调试模式下很多默认不开启的功能都会被打开，具体看上面的TurnOn部分
-<br>2)TurnOn和TurnOff都可以在页面url里面通过增加参数来设置，具体看上面【】里的解释，多个配置可以用&隔开，例如url?cpujs_monitor_on&cpujs_tm_off
-<br>3)TurnOn和TurnOff也可以通过加载完CPUJS之后，通过代码参数赋值来设置，例如：
+<br>1）一般情况下在页面地址的search里面添加cpujs_debugger，即可以进入cpujs的调试模式，在调试模式下很多默认不开启的功能都会被打开，具体看上面的TurnOn部分
+<br>2）TurnOn和TurnOff都可以在页面url里面通过增加参数来设置，具体看上面【】里的解释，多个配置可以用&隔开，例如url?cpujs_monitor_on&cpujs_tm_off
+<br>3）TurnOn和TurnOff也可以通过加载完CPUJS之后，通过代码参数赋值来设置，例如：
 <pre>
 require([' /cpu'],function(cpujs){
 	cpujs.TurnOn.Monitor = true; //打开Monitor曲线
@@ -181,7 +181,7 @@ cpujs.load(fn,arguments);//加载一个任务，并把arguments传给这个函�
 ## cpujs.mark
 ### 1）cpujs.mark接口说明：
 ![cpujs.mark接口说明](http://b270.photo.store.qq.com/psb?/V13WOck71v7tkM/.PFe08ouCW8wTuXEy7FevNrNtqmHWKLUjcEMl5NYKwo!/b/dItf8KCBFgAA&bo=twKyAAAAAAABACA!)
-### 1）通过cpujs.mark在曲线上打标记，方便定位问题：
+### 2）通过cpujs.mark在曲线上打标记，方便定位问题：
 ![通过cpujs.mark在曲线上打标记，方便定位问题](http://b273.photo.store.qq.com/psb?/V13WOck71v7tkM/kcenbmccPzL2P4oKCHWoWGSqUr6dKcjPpaz7IZl2ymc!/b/dORexqKNFQAA&bo=OAL6AAAAAAABAOc!)
-### 1）任务调度器通过cpujs.mark把存在性能问题的函数给标记出来（鼠标移到mark上面可以看到具体的函数内容）：
+### 3）任务调度器通过cpujs.mark把存在性能问题的函数给标记出来（鼠标移到mark上面可以看到具体的函数内容）：
 ![任务调度器通过cpujs.mark把存在性能问题的函数给标记出来](http://b270.photo.store.qq.com/psb?/V13WOck71v7tkM/4*SX4HXUvGlAR5cOFK9q50XNR*JF4hIX1qRjEQLO82w!/b/dOTW9KBhGAAA&bo=DQIaAQAAAAABADM!)

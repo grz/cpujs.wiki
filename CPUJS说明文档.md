@@ -179,9 +179,9 @@ cpujs.load(fn,arguments);//加载一个任务，并把arguments传给这个函�
 # CPUJS的其他功能
 
 ## cpujs.mark
-### cpujs.mark接口说明：
+### 1）cpujs.mark接口说明：
 ![cpujs.mark接口说明](http://b270.photo.store.qq.com/psb?/V13WOck71v7tkM/.PFe08ouCW8wTuXEy7FevNrNtqmHWKLUjcEMl5NYKwo!/b/dItf8KCBFgAA&bo=twKyAAAAAAABACA!)
-### 通过cpujs.mark在曲线上打标记，方便定位问题：
+### 1）通过cpujs.mark在曲线上打标记，方便定位问题：
 ![通过cpujs.mark在曲线上打标记，方便定位问题](http://b273.photo.store.qq.com/psb?/V13WOck71v7tkM/kcenbmccPzL2P4oKCHWoWGSqUr6dKcjPpaz7IZl2ymc!/b/dORexqKNFQAA&bo=OAL6AAAAAAABAOc!)
-### 任务调度器通过cpujs.mark把存在性能问题的函数给标记出来（鼠标移到mark上面可以看到具体的函数内容）：
+### 1）任务调度器通过cpujs.mark把存在性能问题的函数给标记出来（鼠标移到mark上面可以看到具体的函数内容）：
 ![任务调度器通过cpujs.mark把存在性能问题的函数给标记出来](http://b270.photo.store.qq.com/psb?/V13WOck71v7tkM/4*SX4HXUvGlAR5cOFK9q50XNR*JF4hIX1qRjEQLO82w!/b/dOTW9KBhGAAA&bo=DQIaAQAAAAABADM!)

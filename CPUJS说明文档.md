@@ -175,3 +175,13 @@ cpujs.load(fn,arguments);//加载一个任务，并把arguments传给这个函�
 </pre>
 <br>可见任务调度器是可以保证逻辑运行的顺序的。
 <br>至于代码级的JS性能优化，则大家可以参考类似《高性能Javascript》等书籍或是Mozilla的JS引擎工程师David的文章《Know Your Engines: How to Make Your JavaScript Fast》
+
+# CPUJS的其他功能
+
+## cpujs.mark
+### cpujs.mark接口说明：
+![cpujs.mark接口说明](http://b270.photo.store.qq.com/psb?/V13WOck71v7tkM/.PFe08ouCW8wTuXEy7FevNrNtqmHWKLUjcEMl5NYKwo!/b/dItf8KCBFgAA&bo=twKyAAAAAAABACA!)
+### 通过cpujs.mark在曲线上打标记，方便定位问题：
+![通过cpujs.mark在曲线上打标记，方便定位问题](http://b273.photo.store.qq.com/psb?/V13WOck71v7tkM/kcenbmccPzL2P4oKCHWoWGSqUr6dKcjPpaz7IZl2ymc!/b/dORexqKNFQAA&bo=OAL6AAAAAAABAOc!)
+### 任务调度器通过cpujs.mark把存在性能问题的函数给标记出来：
+![任务调度器通过cpujs.mark把存在性能问题的函数给标记出来](http://b270.photo.store.qq.com/psb?/V13WOck71v7tkM/4*SX4HXUvGlAR5cOFK9q50XNR*JF4hIX1qRjEQLO82w!/b/dOTW9KBhGAAA&bo=DQIaAQAAAAABADM!)

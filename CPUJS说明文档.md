@@ -185,3 +185,8 @@ cpujs.load(fn,arguments);//加载一个任务，并把arguments传给这个函�
 ![通过cpujs.mark在曲线上打标记，方便定位问题](http://b273.photo.store.qq.com/psb?/V13WOck71v7tkM/kcenbmccPzL2P4oKCHWoWGSqUr6dKcjPpaz7IZl2ymc!/b/dORexqKNFQAA&bo=OAL6AAAAAAABAOc!)
 ### 3）任务调度器通过cpujs.mark把存在性能问题的函数给标记出来（鼠标移到mark上面可以看到具体的函数内容）：
 ![任务调度器通过cpujs.mark把存在性能问题的函数给标记出来](http://b270.photo.store.qq.com/psb?/V13WOck71v7tkM/4*SX4HXUvGlAR5cOFK9q50XNR*JF4hIX1qRjEQLO82w!/b/dOTW9KBhGAAA&bo=DQIaAQAAAAABADM!)
+
+
+
+书签工具：
+javascript:function cpu(){window.CPU_DEBUGGER_TURN_ON=1;var d=document,b=d.body;try{if(!b)throw(0);d.title="【QZONE CPU】";if(typeof(QZFL)=="undefined"){var s1=d.createElement("scr"+"ipt");s1.setAttribute("src","http://qzs.qq.com/ac/qzone/qzfl/qzfl_2.1.1.4.js");b.appendChild(s1);}if(typeof(QZONE)=="undefined"||typeof(QZONE.CPU)=="undefined"){var s2=d.createElement("scr"+"ipt");s2.setAttribute("src","http://qzs.qq.com/qzone/v6/engine/cpu/cpu.js?grz="+Math.random());b.appendChild(s2);window.CPU_DEBUGGER_PAUSE=0;}else{window.CPU_DEBUGGER_PAUSE=!window.CPU_DEBUGGER_PAUSE;}}catch(e){alert(e);}}cpu();void(0)
